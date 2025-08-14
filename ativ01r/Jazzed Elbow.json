@@ -1,0 +1,3611 @@
+{
+  "firstLayout": "",
+  "gdVersion": {
+    "build": 238,
+    "major": 5,
+    "minor": 5,
+    "revision": 0
+  },
+  "properties": {
+    "adaptGameResolutionAtRuntime": true,
+    "antialiasingMode": "MSAA",
+    "antialisingEnabledOnMobile": false,
+    "folderProject": false,
+    "orientation": "default",
+    "packageName": "com.example.gamename",
+    "pixelsRounding": false,
+    "projectUuid": "4679c958-ddd4-4082-b5dc-e350497909ef",
+    "scaleMode": "linear",
+    "sizeOnStartupMode": "adaptWidth",
+    "templateSlug": "",
+    "version": "1.0.0",
+    "name": "Jazzed Elbow",
+    "description": "",
+    "author": "",
+    "windowWidth": 432,
+    "windowHeight": 240,
+    "latestCompilationDirectory": "C:\\Users\\Aluno\\Downloads\\aula01r",
+    "maxFPS": 60,
+    "minFPS": 20,
+    "verticalSync": false,
+    "platformSpecificAssets": {},
+    "loadingScreen": {
+      "backgroundColor": 0,
+      "backgroundFadeInDuration": 0.2,
+      "backgroundImageResourceName": "",
+      "gdevelopLogoStyle": "light",
+      "logoAndProgressFadeInDuration": 0.2,
+      "logoAndProgressLogoFadeInDelay": 0,
+      "minDuration": 1.5,
+      "progressBarColor": 16777215,
+      "progressBarHeight": 20,
+      "progressBarMaxWidth": 200,
+      "progressBarMinWidth": 40,
+      "progressBarWidthPercent": 30,
+      "showGDevelopSplash": true,
+      "showProgressBar": true
+    },
+    "watermark": {
+      "placement": "bottom-left",
+      "showWatermark": true
+    },
+    "authorIds": [],
+    "authorUsernames": [],
+    "categories": [],
+    "playableDevices": [],
+    "extensionProperties": [],
+    "platforms": [
+      {
+        "name": "GDevelop JS platform"
+      }
+    ],
+    "currentPlatform": "GDevelop JS platform"
+  },
+  "resources": {
+    "resources": [
+      {
+        "file": "Big Clouds.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Big Clouds.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Terrain (32x32).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Terrain (32x32).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Run 01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Run 01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Run 02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Run 02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Run 03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Run 03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Run 04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Run 04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Run 05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Run 05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Run 06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Run 06.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Idle 01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Idle 01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Idle 02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Idle 02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Idle 03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Idle 03.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Idle 04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Idle 04.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Idle 05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Idle 05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Captura de tela 2025-08-12 113600.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Captura de tela 2025-08-12 113600.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Captura de tela 2025-08-12 114127.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Captura de tela 2025-08-12 114127.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12 114127.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12 114127.png\"}",
+        "name": "Captura de tela 2025-08-12 114127",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114128.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114128.png\"}",
+        "name": "Captura de tela 2025-08-12114128",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114129.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114129.png\"}",
+        "name": "Captura de tela 2025-08-12114129",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114130.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114130.png\"}",
+        "name": "Captura de tela 2025-08-12114130",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114131.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114131.png\"}",
+        "name": "Captura de tela 2025-08-12114131",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114132.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114132.png\"}",
+        "name": "Captura de tela 2025-08-12114132",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114133.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114133.png\"}",
+        "name": "Captura de tela 2025-08-12114133",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114134.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114134.png\"}",
+        "name": "Captura de tela 2025-08-12114134",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114135.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114135.png\"}",
+        "name": "Captura de tela 2025-08-12114135",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114136.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114136.png\"}",
+        "name": "Captura de tela 2025-08-12114136",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114137.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114137.png\"}",
+        "name": "Captura de tela 2025-08-12114137",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114138.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114138.png\"}",
+        "name": "Captura de tela 2025-08-12114138",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114139.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114139.png\"}",
+        "name": "Captura de tela 2025-08-12114139",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114140.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114140.png\"}",
+        "name": "Captura de tela 2025-08-12114140",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114141.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12114141",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114142.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114142.png\"}",
+        "name": "Captura de tela 2025-08-12114142",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114143.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114143.png\"}",
+        "name": "Captura de tela 2025-08-12114143",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114144.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114144.png\"}",
+        "name": "Captura de tela 2025-08-12114144",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114145.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114145.png\"}",
+        "name": "Captura de tela 2025-08-12114145",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114146.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114146.png\"}",
+        "name": "Captura de tela 2025-08-12114146",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114147.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114147.png\"}",
+        "name": "Captura de tela 2025-08-12114147",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12114148.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12114148.png\"}",
+        "name": "Captura de tela 2025-08-12114148",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Captura de tela 2025-08-12 134844.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Captura de tela 2025-08-12 134844.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12 134844.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12 134844",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134845.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134845",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134846.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134846",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134847.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134847",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134848.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134848",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134849.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134849",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134850.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134850",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134851.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134851",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134852.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134852.png\"}",
+        "name": "Captura de tela 2025-08-12134852",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134853.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134853.png\"}",
+        "name": "Captura de tela 2025-08-12134853",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134854.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134854.png\"}",
+        "name": "Captura de tela 2025-08-12134854",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134855.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134855.png\"}",
+        "name": "Captura de tela 2025-08-12134855",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134856.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134856.png\"}",
+        "name": "Captura de tela 2025-08-12134856",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134857.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134857.png\"}",
+        "name": "Captura de tela 2025-08-12134857",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134858.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134858.png\"}",
+        "name": "Captura de tela 2025-08-12134858",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134859.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/Captura de tela 2025-08-12134859.png\"}",
+        "name": "Captura de tela 2025-08-12134859",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134860.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134860",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Captura de tela 2025-08-12134861.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "Captura de tela 2025-08-12134861",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "bau.png",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"bau.png\",\"extension\":\".png\"}",
+        "name": "bau.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "sprites_megaman_-running-1024x410.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprites_megaman_-running-1024x410.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x410.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x410",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x411.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x411",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x412.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x412",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x413.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x413",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x414.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x414",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x415.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x415",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x416.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x416",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x417.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x417",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x418.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x418",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x419.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x419",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x420.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x420",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x421.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x421",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x422.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x422",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x423.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x423",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x424.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x424",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x425.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x425",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x426.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x426",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x427.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x427",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x428.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x428",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprites_megaman_-running-1024x429.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "sprites_megaman_-running-1024x429",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/correndo.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "correndo",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/correndo2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "correndo2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/correndo3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "correndo3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/correndo4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "correndo4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/correndo5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "correndo5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/correndo6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "correndo6",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "bau.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "bau.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "400w-_GLrukzRwCs.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "400w-_GLrukzRwCs.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Design sem nome (1).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Design sem nome (1).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite2.png\"}",
+        "name": "NewSprite2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewPanelSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "NewPanelSprite",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewPanelSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "NewPanelSprite2",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewPanelSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "NewPanelSprite3",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewPanelSprite4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "NewPanelSprite4",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewPanelSprite5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\",\"pskl\":{}}",
+        "name": "NewPanelSprite5",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP2.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP2.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "istockphoto-165794070-612x612.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "istockphoto-165794070-612x612.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "pngtree-gold-explosion-effect-png-image_6025073.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "pngtree-gold-explosion-effect-png-image_6025073.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (1).webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP (1).webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (2).webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP (2).webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "pixel-art-vectorstyle-image-treasure-260nw-2271330145.webp",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"pixel-art-vectorstyle-image-treasure-260nw-2271330145.webp\",\"extension\":\".png\"}",
+        "name": "pixel-art-vectorstyle-image-treasure-260nw-2271330145.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "pixel-art-vectorstyle-image-treasure-260nw-2271330144.webp",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"pixel-art-vectorstyle-image-treasure-260nw-2271330144.webp\",\"extension\":\".png\"}",
+        "name": "pixel-art-vectorstyle-image-treasure-260nw-2271330144.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "pixel-art-vectorstyle-image-treasure-260nw-2271330143.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "pixel-art-vectorstyle-image-treasure-260nw-2271330143.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP3.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP3.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Captura de tela 2025-08-14 111531.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Captura de tela 2025-08-14 111531.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Big Clouds2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Big Clouds2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "R.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "R.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "R2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "R2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP4.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP4.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (1)2.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP (1)2.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (3).webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP (3).webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "fundo-de-estilo-de-arte-de-pixel-de-ceu-rosa-azul-pastel-com-espaco-de-copia_176697-1795.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "fundo-de-estilo-de-arte-de-pixel-de-ceu-rosa-azul-pastel-com-espaco-de-copia_176697-1795.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "fundo-de-estilo-de-arte-de-pixel-de-ceu-rosa-azul-pastel-com-espaco-de-copia_176697-1794.jpg",
+        "kind": "image",
+        "metadata": "",
+        "name": "fundo-de-estilo-de-arte-de-pixel-de-ceu-rosa-azul-pastel-com-espaco-de-copia_176697-1794.jpg",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP5.webp",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"OIP5.webp\",\"extension\":\".png\",\"pskl\":{}}",
+        "name": "OIP5.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (1)3.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP (1)3.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (1)4.webp",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"OIP (1)4.webp\",\"extension\":\".png\",\"pskl\":{}}",
+        "name": "OIP (1)4.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (1)5.webp",
+        "kind": "image",
+        "metadata": "{\"localFilePath\":\"OIP (1)5.webp\",\"extension\":\".png\",\"pskl\":{}}",
+        "name": "OIP (1)5.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "OIP (1)6.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "OIP (1)6.webp",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/pixel-art-vectorstyle-image-treasure-260nw-2271330144.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "pixel-art-vectorstyle-image-treasure-260nw-2271330144",
+        "smoothed": true,
+        "userAdded": false
+      }
+    ],
+    "resourceFolders": []
+  },
+  "objects": [
+    {
+      "adaptCollisionMaskAutomatically": false,
+      "assetStoreId": "",
+      "name": "moeda",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "Captura de tela 2025-08-12 114127",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Captura de tela 2025-08-12114142",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 32,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 112
+                      },
+                      {
+                        "x": 32,
+                        "y": 112
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Captura de tela 2025-08-12114143",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 32,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 112
+                      },
+                      {
+                        "x": 32,
+                        "y": 112
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Captura de tela 2025-08-12114144",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 32,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 112
+                      },
+                      {
+                        "x": 32,
+                        "y": 112
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Captura de tela 2025-08-12114145",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 32,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 112
+                      },
+                      {
+                        "x": 32,
+                        "y": 112
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Captura de tela 2025-08-12114146",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 32,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 112
+                      },
+                      {
+                        "x": 32,
+                        "y": 112
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Captura de tela 2025-08-12114147",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 32,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 112
+                      },
+                      {
+                        "x": 32,
+                        "y": 112
+                      }
+                    ]
+                  ]
+                },
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "Captura de tela 2025-08-12114148",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 32,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 1
+                      },
+                      {
+                        "x": 78,
+                        "y": 112
+                      },
+                      {
+                        "x": 32,
+                        "y": 112
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "bau",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "NewSprite",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": true,
+              "metadata": "{\"pskl\":{}}",
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "NewSprite2",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 253,
+                        "y": 144
+                      },
+                      {
+                        "x": 373,
+                        "y": 144
+                      },
+                      {
+                        "x": 373,
+                        "y": 225
+                      },
+                      {
+                        "x": 253,
+                        "y": 225
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "moeda"
+      },
+      {
+        "objectName": "bau"
+      }
+    ]
+  },
+  "objectsGroups": [],
+  "variables": [],
+  "layouts": [
+    {
+      "b": 241,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "fase1",
+      "name": "fase1",
+      "r": 133,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "",
+      "v": 205,
+      "uiSettings": {
+        "grid": true,
+        "gridType": "rectangular",
+        "gridWidth": 16,
+        "gridHeight": 16,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": true,
+        "zoomFactor": 1.1250728894660593,
+        "windowMask": false
+      },
+      "objectsGroups": [],
+      "variables": [
+        {
+          "name": "Pontos",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "vida2",
+          "type": "number",
+          "value": 3
+        }
+      ],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "nuvem",
+          "persistentUuid": "3cd5e3e3-eb0d-4f91-b5ac-4404c8e2d771",
+          "width": 0,
+          "x": 143,
+          "y": 146,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 512,
+          "keepRatio": true,
+          "layer": "",
+          "name": "nuvem",
+          "persistentUuid": "97358898-7414-4597-bb5f-98937681ae62",
+          "width": 912,
+          "x": -240,
+          "y": -176,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "chao",
+          "persistentUuid": "4f5610d3-201f-43ec-aa07-5684b577253e",
+          "width": 0,
+          "x": 178,
+          "y": 321,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 40,
+          "keepRatio": true,
+          "layer": "",
+          "name": "pirata",
+          "persistentUuid": "8955ca5d-9065-4c39-9d50-5df4dad979f2",
+          "width": 64,
+          "x": -10,
+          "y": 131,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 224,
+          "keepRatio": true,
+          "layer": "",
+          "name": "chao",
+          "persistentUuid": "cac81fc4-2da9-4846-8499-3f0af828fec7",
+          "width": 432,
+          "x": 0,
+          "y": 16,
+          "zOrder": 5,
+          "numberProperties": [],
+          "stringProperties": [
+            {
+              "name": "tilemap",
+              "value": "{\"tileWidth\":32,\"tileHeight\":32,\"dimX\":17,\"dimY\":9,\"layers\":[{\"id\":0,\"alpha\":1,\"tiles\":[[0,2,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],[34,36,-1,-1,-1,72,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],[-1,68,69,69,70,-1,-1,-1,-1,-1,-1,-1,-1,-1,72,-1,-1],[-1,-1,-1,52,-1,-1,-1,-1,-1,-1,72,-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,-1,-1,-1,72,-1,-1,-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,4,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],[0,1,2,-1,-1,21,-1,-1,-1,-1,-1,-1,68,69,69,69,70],[17,18,19,-1,72,38,-1,-1,-1,60,61,-1,-1,-1,-1,-1,-1],[34,35,36,-1,-1,-1,-1,-1,-1,77,78,-1,-1,-1,-1,-1,-1]]}]}"
+            }
+          ],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "cb95319e-98d8-4ef0-a32f-16f918e47841",
+          "width": 16,
+          "x": 208,
+          "y": 64,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "",
+          "name": "planta_mortal",
+          "persistentUuid": "63204619-e5b5-49ec-a7c8-d0239a5363f1",
+          "width": 32,
+          "x": 240,
+          "y": 144,
+          "zOrder": 7,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "1f26997b-d5dc-4787-bbab-697c09be8197",
+          "width": 16,
+          "x": 64,
+          "y": 32,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "979d87b3-f7df-4970-89f1-e3f5e9b08908",
+          "width": 16,
+          "x": 368,
+          "y": 32,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 80,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bau2",
+          "persistentUuid": "0b58ba51-8c01-4901-b21c-10a1ea8fb9f3",
+          "width": 128,
+          "x": -48,
+          "y": -32,
+          "zOrder": 8,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 32,
+          "keepRatio": true,
+          "layer": "",
+          "name": "planta_mortal",
+          "persistentUuid": "514b3689-0a42-403e-94bb-d1459ca09637",
+          "width": 16,
+          "x": 112,
+          "y": 160,
+          "zOrder": 7,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 16,
+          "keepRatio": true,
+          "layer": "",
+          "name": "pontos",
+          "persistentUuid": "27b22e3b-8272-4afd-9e4a-eab02324811e",
+          "width": 96,
+          "x": 160,
+          "y": 0,
+          "zOrder": 15,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "vida",
+          "persistentUuid": "341b9d70-e413-4b59-8686-51618dd45ba7",
+          "width": 80,
+          "x": 160,
+          "y": 14,
+          "zOrder": 16,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 82,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bau",
+          "persistentUuid": "4d5ca6f9-f508-4436-8a8b-03666ce5d044",
+          "width": 130,
+          "x": -50,
+          "y": -32,
+          "zOrder": 17,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 18,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "d3c0dddd-2a01-4c32-9ece-bbbce7505921",
+          "width": 16,
+          "x": 400,
+          "y": 144,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "nuvem",
+          "texture": "OIP (1)3.webp",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "name": "chao",
+          "type": "TileMap::SimpleTileMap",
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "content": {
+            "atlasImage": "Terrain (32x32).png",
+            "rowCount": 5,
+            "columnCount": 17,
+            "tileSize": 32,
+            "tilesWithHitBox": "80,66,67,0,1,2,4,68,69,70,72,61,60,64,21,17,19,38,36,35,34,77,78"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "pirata",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "PlatformerObject",
+              "type": "PlatformBehavior::PlatformerObjectBehavior",
+              "acceleration": 1500,
+              "canGoDownFromJumpthru": true,
+              "canGrabPlatforms": false,
+              "canGrabWithoutMoving": true,
+              "deceleration": 1500,
+              "gravity": 1000,
+              "ignoreDefaultControls": false,
+              "jumpSpeed": 600,
+              "jumpSustainTime": 0.2,
+              "ladderClimbingSpeed": 150,
+              "maxFallingSpeed": 700,
+              "maxSpeed": 250,
+              "slopeMaxAngle": 60,
+              "useLegacyTrajectory": false,
+              "useRepeatedJump": false,
+              "xGrabTolerance": 10,
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "correndo",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "correndo",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "correndo2",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "correndo3",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "correndo4",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "correndo5",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "correndo6",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "parado",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Idle 01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Idle 02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Idle 03.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Idle 04.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Idle 05.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 20,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 6
+                          },
+                          {
+                            "x": 44,
+                            "y": 33
+                          },
+                          {
+                            "x": 20,
+                            "y": 33
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "planta_mortal",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Captura de tela 2025-08-12 134844",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.2,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134852",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134860",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134854",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134855",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134856",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134857",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134858",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134859",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134853",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Captura de tela 2025-08-12134861",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 84
+                          },
+                          {
+                            "x": 84,
+                            "y": 157
+                          },
+                          {
+                            "x": 0,
+                            "y": 157
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": true,
+          "name": "pontos",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "PONTOS",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "pontos\n",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 16,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": true,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "pontos\n",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "color": "0;0;0"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bottomMargin": 0,
+          "height": 32,
+          "leftMargin": 0,
+          "name": "painel",
+          "rightMargin": 0,
+          "texture": "OIP (1)5.webp",
+          "tiled": false,
+          "topMargin": 0,
+          "type": "PanelSpriteObject::PanelSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": true,
+          "name": "vida",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "vida",
+              "type": "number",
+              "value": 4
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "vida: 3",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 16,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": true,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "vida: 3",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "color": "0;0;0"
+          }
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "nuvem"
+          },
+          {
+            "objectName": "pirata"
+          },
+          {
+            "objectName": "chao"
+          },
+          {
+            "objectName": "planta_mortal"
+          },
+          {
+            "objectName": "pontos"
+          },
+          {
+            "objectName": "painel"
+          },
+          {
+            "objectName": "vida"
+          }
+        ]
+      },
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "CentreCamera"
+              },
+              "parameters": [
+                "",
+                "pirata",
+                "",
+                "",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "pirata",
+                "moeda",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "moeda",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Pontos",
+                "+",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "pontos",
+                "Text",
+                "=",
+                "\"PONTOS: \" + Pontos"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "pirata",
+                "planta_mortal",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "pirata",
+                "=",
+                "-10"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreY"
+              },
+              "parameters": [
+                "pirata",
+                "=",
+                "131"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "vida2",
+                "-",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "vida",
+                "Text",
+                "=",
+                "\"vida: \" + vida2"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "pirata",
+                "bau",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"vitoria\"",
+                ""
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "nuvem",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "chao",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Platform",
+          "type": "PlatformBehavior::PlatformBehavior"
+        },
+        {
+          "name": "PlatformerObject",
+          "type": "PlatformBehavior::PlatformerObjectBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "vitoria",
+      "name": "vitoria",
+      "r": 255,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "",
+      "v": 255,
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 0.8347436835791286,
+        "windowMask": false
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 8,
+          "keepRatio": true,
+          "layer": "",
+          "name": "NewTileMap2",
+          "persistentUuid": "d1c7e1b4-28b7-414b-b579-534a9f543f45",
+          "width": 15,
+          "x": 156,
+          "y": 86,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 95,
+          "keepRatio": true,
+          "layer": "",
+          "name": "vitoria",
+          "persistentUuid": "ef35cbb3-b74b-406f-b91d-7202f461452d",
+          "width": 378,
+          "x": 20,
+          "y": 65,
+          "zOrder": 8,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 24,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "901ce139-7940-4faf-98aa-fa6124e0d544",
+          "width": 27,
+          "x": 38,
+          "y": 180,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 24,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "42732626-cecb-4f8c-a2d4-2dff209cd3e9",
+          "width": 27,
+          "x": 79,
+          "y": 142,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 24,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "ed0b0b74-ead6-4946-b456-03d5f80bda08",
+          "width": 27,
+          "x": 320,
+          "y": 136,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 24,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "33f1e216-ef46-43a0-be6d-3d52ab79b209",
+          "width": 27,
+          "x": 350,
+          "y": 87,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 24,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "7922ac7c-656c-4000-8c67-6bc76a27c696",
+          "width": 27,
+          "x": 53,
+          "y": 96,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "fundo",
+          "name": "fundo",
+          "opacity": 217,
+          "persistentUuid": "2ed59196-09cf-40d7-bd97-aefde4806091",
+          "width": 0,
+          "x": -21,
+          "y": -85,
+          "zOrder": 12,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 24,
+          "keepRatio": true,
+          "layer": "",
+          "name": "moeda",
+          "persistentUuid": "7f8c304e-acb0-4af3-928c-0d8b0a9e3cbd",
+          "width": 27,
+          "x": 336,
+          "y": 192,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 128,
+          "keepRatio": true,
+          "layer": "",
+          "name": "bau2",
+          "persistentUuid": "4618d8a6-930f-4356-90fe-1010e03d3c01",
+          "width": 132,
+          "x": 157,
+          "y": 110,
+          "zOrder": 13,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": true,
+          "name": "vitoria",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "parabens! você venceu!",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 40,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": true,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "parabens! você venceu!",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "center",
+            "characterSize": 40,
+            "color": "0;0;0"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "bau2",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "pixel-art-vectorstyle-image-treasure-260nw-2271330144",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "metadata": "{\"pskl\":{}}",
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "pixel-art-vectorstyle-image-treasure-260nw-2271330144",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 6,
+                            "y": 44
+                          },
+                          {
+                            "x": 250,
+                            "y": 44
+                          },
+                          {
+                            "x": 250,
+                            "y": 248
+                          },
+                          {
+                            "x": 6,
+                            "y": 248
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "NewTiledSprite",
+          "texture": "",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "fundo",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "OIP (1)6.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 474,
+                            "y": 0
+                          },
+                          {
+                            "x": 474,
+                            "y": 474
+                          },
+                          {
+                            "x": 0,
+                            "y": 474
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "vitoria"
+          },
+          {
+            "objectName": "bau2"
+          },
+          {
+            "objectName": "NewTiledSprite"
+          },
+          {
+            "objectName": "fundo"
+          }
+        ]
+      },
+      "events": [],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "fundo",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ]
+    }
+  ],
+  "externalEvents": [
+    {
+      "associatedLayout": "",
+      "name": "Eventos externos sem título",
+      "events": []
+    }
+  ],
+  "eventsFunctionsExtensions": [],
+  "externalLayouts": []
+}
